@@ -1,0 +1,39 @@
+{
+ "summary": {
+  "agent": "codex",
+  "sessions": 1,
+  "rounds": 1,
+  "trials": 1,
+  "passed": 0,
+  "resumed": 0,
+  "disconnects": 0,
+  "loop_errors": [],
+  "run_pass": false
+ },
+ "trials": [
+  {
+   "round": 0,
+   "i": 0,
+   "session": "01a2390e-ac89-7000-9244-98586655ebab",
+   "resumed": false,
+   "seconds": 0.3,
+   "closes": [],
+   "tail": [
+    "2026-12-02T23:20:00.009012Z ERROR codex_core::session::session: failed to initialize thread persistence: thread-store conflict: thread 01a2390e-ac89-7000-9244-98586655ebab already has an active writer",
+    "2026-12-02T23:20:00.009054Z ERROR codex_core::session: Failed to create session: thread-store conflict: thread 01a2390e-ac89-7000-9244-98586655ebab already has an active writer",
+    "Error: thread/resume: thread/resume failed: thread 01a2390e-ac89-7000-9244-98586655ebab already has an active writer (code -32600)"
+   ],
+   "pass": false
+  }
+ ],
+ "args": {
+  "agent": "codex",
+  "sessions": 1,
+  "rounds": 1,
+  "sleep": 150,
+  "wake": 90,
+  "idle": 5,
+  "model": "haiku",
+  "out": "/tmp/pocket-soak"
+ }
+}

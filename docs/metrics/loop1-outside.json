@@ -1,0 +1,44 @@
+{
+ "summary": {
+  "agent": "outside",
+  "sessions": 2,
+  "rounds": 1,
+  "trials": 2,
+  "passed": 2,
+  "outside_ok": 2,
+  "marked_stale": 0,
+  "disconnects": 0,
+  "loop_errors": [],
+  "run_pass": true
+ },
+ "trials": [
+  {
+   "round": 0,
+   "i": 0,
+   "session": "6e50b792-d385-484d-aa09-f845dc6d6166",
+   "outside_ok": true,
+   "marked_stale": false,
+   "answer": "PURPLE-0",
+   "pass": true
+  },
+  {
+   "round": 0,
+   "i": 1,
+   "session": "a9f4931d-67a0-402e-92db-0a6af59cd190",
+   "outside_ok": true,
+   "marked_stale": false,
+   "answer": "PURPLE-1",
+   "pass": true
+  }
+ ],
+ "args": {
+  "agent": "outside",
+  "sessions": 2,
+  "rounds": 1,
+  "sleep": 150,
+  "wake": 90,
+  "idle": 90,
+  "model": "haiku",
+  "out": "/tmp/pocket-soak"
+ }
+}

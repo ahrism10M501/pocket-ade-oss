@@ -1,0 +1,592 @@
+{
+ "summary": {
+  "agent": "claude",
+  "sessions": 4,
+  "rounds": 3,
+  "trials": 12,
+  "passed": 12,
+  "survived": 12,
+  "woke": 12,
+  "finished": 12,
+  "no_close": 12,
+  "disconnects": 0,
+  "loop_errors": [],
+  "run_pass": true
+ },
+ "trials": [
+  {
+   "round": 0,
+   "i": 0,
+   "session": "e87fd401-7643-4ab2-bd0c-88f7ab439672",
+   "started": true,
+   "turn_end": 4.7,
+   "done_at": 154.9,
+   "woke_at": 154.9,
+   "survived": true,
+   "woke": true,
+   "statuses": [
+    [
+     0.4,
+     "idle",
+     false
+    ],
+    [
+     1.3,
+     "running",
+     false
+    ],
+    [
+     4.6,
+     "idle",
+     true
+    ],
+    [
+     154.8,
+     "running",
+     false
+    ],
+    [
+     154.8,
+     "idle",
+     true
+    ],
+    [
+     496.2,
+     "disconnected",
+     false
+    ]
+   ],
+   "finished": true,
+   "closes_before_wake": [],
+   "no_close": true,
+   "pass": true
+  },
+  {
+   "round": 0,
+   "i": 1,
+   "session": "601d999f-0e92-4d9a-b396-9257fceb08b4",
+   "started": true,
+   "turn_end": 4.7,
+   "done_at": 154.9,
+   "woke_at": 154.9,
+   "survived": true,
+   "woke": true,
+   "statuses": [
+    [
+     0.6,
+     "idle",
+     false
+    ],
+    [
+     1.3,
+     "running",
+     false
+    ],
+    [
+     4.3,
+     "idle",
+     true
+    ],
+    [
+     154.6,
+     "running",
+     false
+    ],
+    [
+     154.7,
+     "idle",
+     true
+    ],
+    [
+     496.2,
+     "disconnected",
+     false
+    ]
+   ],
+   "finished": true,
+   "closes_before_wake": [],
+   "no_close": true,
+   "pass": true
+  },
+  {
+   "round": 0,
+   "i": 2,
+   "session": "816f1656-1290-46b8-9e68-6724e049b4c2",
+   "started": true,
+   "turn_end": 4.7,
+   "done_at": 154.9,
+   "woke_at": 154.9,
+   "survived": true,
+   "woke": true,
+   "statuses": [
+    [
+     1.0,
+     "idle",
+     false
+    ],
+    [
+     1.3,
+     "running",
+     false
+    ],
+    [
+     4.6,
+     "idle",
+     true
+    ],
+    [
+     154.5,
+     "running",
+     false
+    ],
+    [
+     154.7,
+     "idle",
+     true
+    ],
+    [
+     496.2,
+     "disconnected",
+     false
+    ]
+   ],
+   "finished": true,
+   "closes_before_wake": [],
+   "no_close": true,
+   "pass": true
+  },
+  {
+   "round": 0,
+   "i": 3,
+   "session": "fdf02874-c0b2-4714-8b02-17c1973535f2",
+   "started": true,
+   "turn_end": 4.7,
+   "done_at": 154.9,
+   "woke_at": 164.9,
+   "survived": true,
+   "woke": true,
+   "statuses": [
+    [
+     1.3,
+     "idle",
+     false
+    ],
+    [
+     1.3,
+     "running",
+     false
+    ],
+    [
+     4.7,
+     "idle",
+     true
+    ],
+    [
+     154.9,
+     "running",
+     false
+    ],
+    [
+     154.9,
+     "idle",
+     true
+    ],
+    [
+     496.2,
+     "disconnected",
+     false
+    ]
+   ],
+   "finished": true,
+   "closes_before_wake": [],
+   "no_close": true,
+   "pass": true
+  },
+  {
+   "round": 1,
+   "i": 0,
+   "session": "6888480f-8408-4af7-a6bb-968ee90874b6",
+   "started": true,
+   "turn_end": 169.9,
+   "done_at": 320.1,
+   "woke_at": 320.1,
+   "survived": true,
+   "woke": true,
+   "statuses": [
+    [
+     165.2,
+     "idle",
+     false
+    ],
+    [
+     166.3,
+     "running",
+     false
+    ],
+    [
+     169.7,
+     "idle",
+     true
+    ],
+    [
+     319.7,
+     "running",
+     false
+    ],
+    [
+     319.8,
+     "idle",
+     true
+    ],
+    [
+     496.2,
+     "disconnected",
+     false
+    ]
+   ],
+   "finished": true,
+   "closes_before_wake": [],
+   "no_close": true,
+   "pass": true
+  },
+  {
+   "round": 1,
+   "i": 1,
+   "session": "6aa2e94a-c8a9-4fb9-94e6-6831e6e051b0",
+   "started": true,
+   "turn_end": 169.9,
+   "done_at": 320.1,
+   "woke_at": 320.1,
+   "survived": true,
+   "woke": true,
+   "statuses": [
+    [
+     165.6,
+     "idle",
+     false
+    ],
+    [
+     166.3,
+     "running",
+     false
+    ],
+    [
+     169.3,
+     "idle",
+     true
+    ],
+    [
+     319.4,
+     "running",
+     false
+    ],
+    [
+     319.7,
+     "idle",
+     true
+    ],
+    [
+     496.2,
+     "disconnected",
+     false
+    ]
+   ],
+   "finished": true,
+   "closes_before_wake": [],
+   "no_close": true,
+   "pass": true
+  },
+  {
+   "round": 1,
+   "i": 2,
+   "session": "1a0fa87e-1ebe-4536-96cc-5221c183c393",
+   "started": true,
+   "turn_end": 169.9,
+   "done_at": 320.1,
+   "woke_at": 320.1,
+   "survived": true,
+   "woke": true,
+   "statuses": [
+    [
+     166.0,
+     "idle",
+     false
+    ],
+    [
+     166.3,
+     "running",
+     false
+    ],
+    [
+     169.3,
+     "idle",
+     true
+    ],
+    [
+     319.2,
+     "running",
+     false
+    ],
+    [
+     319.2,
+     "idle",
+     true
+    ],
+    [
+     496.2,
+     "disconnected",
+     false
+    ]
+   ],
+   "finished": true,
+   "closes_before_wake": [],
+   "no_close": true,
+   "pass": true
+  },
+  {
+   "round": 1,
+   "i": 3,
+   "session": "9f25f035-c952-464b-81e9-10989bcaf014",
+   "started": true,
+   "turn_end": 169.9,
+   "done_at": 320.1,
+   "woke_at": 330.1,
+   "survived": true,
+   "woke": true,
+   "statuses": [
+    [
+     166.3,
+     "idle",
+     false
+    ],
+    [
+     166.3,
+     "running",
+     false
+    ],
+    [
+     169.9,
+     "idle",
+     true
+    ],
+    [
+     320.1,
+     "running",
+     false
+    ],
+    [
+     320.2,
+     "idle",
+     true
+    ],
+    [
+     496.2,
+     "disconnected",
+     false
+    ]
+   ],
+   "finished": true,
+   "closes_before_wake": [],
+   "no_close": true,
+   "pass": true
+  },
+  {
+   "round": 2,
+   "i": 0,
+   "session": "7ac8210e-de07-483c-8645-274a9765f01b",
+   "started": true,
+   "turn_end": 336.0,
+   "done_at": 486.2,
+   "woke_at": 486.2,
+   "survived": true,
+   "woke": true,
+   "statuses": [
+    [
+     330.4,
+     "idle",
+     false
+    ],
+    [
+     331.5,
+     "running",
+     false
+    ],
+    [
+     334.4,
+     "idle",
+     true
+    ],
+    [
+     484.9,
+     "running",
+     false
+    ],
+    [
+     484.9,
+     "idle",
+     true
+    ],
+    [
+     496.2,
+     "disconnected",
+     false
+    ]
+   ],
+   "finished": true,
+   "closes_before_wake": [],
+   "no_close": true,
+   "pass": true
+  },
+  {
+   "round": 2,
+   "i": 1,
+   "session": "89d4b3f6-2528-4b84-8ca3-55c43bc8f79d",
+   "started": true,
+   "turn_end": 336.0,
+   "done_at": 486.2,
+   "woke_at": 486.2,
+   "survived": true,
+   "woke": true,
+   "statuses": [
+    [
+     330.7,
+     "idle",
+     false
+    ],
+    [
+     331.5,
+     "running",
+     false
+    ],
+    [
+     334.5,
+     "idle",
+     true
+    ],
+    [
+     485.0,
+     "running",
+     false
+    ],
+    [
+     485.0,
+     "idle",
+     true
+    ],
+    [
+     496.2,
+     "disconnected",
+     false
+    ]
+   ],
+   "finished": true,
+   "closes_before_wake": [],
+   "no_close": true,
+   "pass": true
+  },
+  {
+   "round": 2,
+   "i": 2,
+   "session": "85000ae2-b944-4fef-b2f5-390230806430",
+   "started": true,
+   "turn_end": 336.0,
+   "done_at": 486.2,
+   "woke_at": 486.2,
+   "survived": true,
+   "woke": true,
+   "statuses": [
+    [
+     331.1,
+     "idle",
+     false
+    ],
+    [
+     331.5,
+     "running",
+     false
+    ],
+    [
+     335.8,
+     "idle",
+     true
+    ],
+    [
+     484.7,
+     "running",
+     false
+    ],
+    [
+     484.7,
+     "idle",
+     true
+    ],
+    [
+     496.2,
+     "disconnected",
+     false
+    ]
+   ],
+   "finished": true,
+   "closes_before_wake": [],
+   "no_close": true,
+   "pass": true
+  },
+  {
+   "round": 2,
+   "i": 3,
+   "session": "7cb6ae8e-a7b0-4601-af99-00e7cb487689",
+   "started": true,
+   "turn_end": 336.0,
+   "done_at": 486.2,
+   "woke_at": 496.2,
+   "survived": true,
+   "woke": true,
+   "statuses": [
+    [
+     331.5,
+     "idle",
+     false
+    ],
+    [
+     331.5,
+     "running",
+     false
+    ],
+    [
+     336.0,
+     "idle",
+     true
+    ],
+    [
+     486.2,
+     "running",
+     false
+    ],
+    [
+     486.2,
+     "idle",
+     true
+    ],
+    [
+     496.2,
+     "disconnected",
+     false
+    ]
+   ],
+   "finished": true,
+   "closes_before_wake": [],
+   "no_close": true,
+   "pass": true
+  }
+ ],
+ "args": {
+  "agent": "claude",
+  "sessions": 4,
+  "rounds": 3,
+  "sleep": 150,
+  "wake": 90,
+  "idle": 90,
+  "model": "haiku",
+  "out": "/tmp/pocket-soak"
+ }
+}

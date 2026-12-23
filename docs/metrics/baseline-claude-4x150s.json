@@ -1,0 +1,96 @@
+{
+ "summary": {
+  "agent": "claude",
+  "sessions": 4,
+  "rounds": 1,
+  "trials": 4,
+  "passed": 0,
+  "survived": 0,
+  "woke": 0,
+  "finished": 0,
+  "no_close": 0,
+  "disconnects": 0,
+  "loop_errors": [],
+  "run_pass": false
+ },
+ "trials": [
+  {
+   "round": 0,
+   "i": 0,
+   "session": "91189c77-200c-4179-ad11-705c07b41e63",
+   "started": true,
+   "turn_end": 4.5,
+   "done_at": null,
+   "woke_at": null,
+   "survived": false,
+   "woke": false,
+   "finished": false,
+   "closes_before_wake": [
+    75.0
+   ],
+   "no_close": false,
+   "pass": false
+  },
+  {
+   "round": 0,
+   "i": 1,
+   "session": "bd0ff2f8-b1a8-43e6-b228-56e2d2988fa0",
+   "started": true,
+   "turn_end": 4.5,
+   "done_at": null,
+   "woke_at": null,
+   "survived": false,
+   "woke": false,
+   "finished": false,
+   "closes_before_wake": [
+    75.0
+   ],
+   "no_close": false,
+   "pass": false
+  },
+  {
+   "round": 0,
+   "i": 2,
+   "session": "ab3c94d2-fdf3-4b5b-86bd-61f9bc09aa58",
+   "started": true,
+   "turn_end": 4.5,
+   "done_at": null,
+   "woke_at": null,
+   "survived": false,
+   "woke": false,
+   "finished": false,
+   "closes_before_wake": [
+    75.0
+   ],
+   "no_close": false,
+   "pass": false
+  },
+  {
+   "round": 0,
+   "i": 3,
+   "session": "85664f91-5f3b-422c-bce0-520cc1117f4a",
+   "started": true,
+   "turn_end": 4.5,
+   "done_at": null,
+   "woke_at": null,
+   "survived": false,
+   "woke": false,
+   "finished": false,
+   "closes_before_wake": [
+    75.0
+   ],
+   "no_close": false,
+   "pass": false
+  }
+ ],
+ "args": {
+  "agent": "claude",
+  "sessions": 4,
+  "rounds": 1,
+  "sleep": 150,
+  "wake": 90,
+  "idle": 90,
+  "model": "haiku",
+  "out": "/tmp/pocket-soak"
+ }
+}

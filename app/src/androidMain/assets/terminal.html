@@ -1,0 +1,51 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'">
+<link rel="stylesheet" href="xterm.css">
+<style>html,body{margin:0;padding:0;overflow:hidden;background:#101311}body{position:fixed;inset:0}#terminal{position:absolute;inset:0;padding:8px 10px;box-sizing:border-box}.xterm-viewport{scrollbar-width:none}</style>
+</head><body><div id="terminal"></div><script src="xterm.js"></script><script src="addon-fit.js"></script>
+<script>
+const host=document.getElementById('terminal');
+const terminal=new Terminal({fontFamily:'monospace',fontSize:12,lineHeight:1.25,cursorBlink:true,scrollback:5000,theme:{background:'#101311',foreground:'#ebf0e6',cursor:'#b4dd86',selectionBackground:'#374b2e'}});
+const fit=new FitAddon.FitAddon();terminal.loadAddon(fit);terminal.open(host);
+// A physical keyboard copies the selection with Ctrl+Shift+C and pastes with Ctrl+Shift+V, as desktop terminals do.
+terminal.attachCustomKeyEventHandler(e=>{
+  const k=e.key.toLowerCase();
+  if(!e.ctrlKey||!e.shiftKey||(k!=='c'&&k!=='v'))return true;
+  if(e.type==='keydown'){if(k==='c')Pocket.copy(terminal.getSelection());else Pocket.paste()}
+  e.preventDefault();return false;
+});
+terminal.onData(data=>Pocket.input(data));terminal.onResize(size=>Pocket.resize(size.cols,size.rows));
+const bytes=b64=>Uint8Array.from(atob(b64),c=>c.charCodeAt(0));
+window.pocketWrite=data=>terminal.write(bytes(data));
+window.pocketReset=()=>terminal.reset();window.pocketFocus=()=>terminal.focus();
+window.pocketPaste=b64=>terminal.paste(new TextDecoder().decode(bytes(b64)));
+window.pocketFont=size=>{if(terminal.options.fontSize!==size){terminal.options.fontSize=size;try{fit.fit()}catch(e){}}};
+// Same sequences xterm.js sends for hardware keys, including application cursor mode (vim, less, zsh widgets).
+// mod is xterm's modifier parameter: 1 + alt(2) + ctrl(4).
+window.pocketKey=(name,mod)=>{
+  const csi={up:'A',down:'B',right:'C',left:'D',home:'H',end:'F'},tilde={pgup:5,pgdn:6,ins:2,del:3};
+  let seq='';
+  if(name in csi)seq=mod>1?'\x1b[1;'+mod+csi[name]:(terminal.modes.applicationCursorKeysMode?'\x1bO':'\x1b[')+csi[name];
+  else if(name in tilde)seq='\x1b['+tilde[name]+(mod>1?';'+mod:'')+'~';
+  if(seq)Pocket.send(seq);
+};
+// Tap on the prompt line moves the shell cursor there, like a text field. Only on the live normal screen.
+let touch=null;
+host.addEventListener('touchstart',e=>{touch=e.touches.length===1?{x:e.touches[0].clientX,y:e.touches[0].clientY,t:Date.now()}:null},{passive:true});
+host.addEventListener('touchend',e=>{
+  if(!touch)return;const p=e.changedTouches[0],start=touch;touch=null;
+  if(Math.abs(p.clientX-start.x)+Math.abs(p.clientY-start.y)>12||Date.now()-start.t>350)return;
+  const b=terminal.buffer.active,screen=host.querySelector('.xterm-screen');
+  if(!screen||b.type!=='normal'||b.viewportY!==b.baseY)return;
+  const r=screen.getBoundingClientRect(),row=Math.floor((p.clientY-r.top)/(r.height/terminal.rows));
+  if(row!==b.cursorY)return;
+  const col=Math.max(0,Math.min(terminal.cols-1,Math.floor((p.clientX-r.left)/(r.width/terminal.cols))));
+  const delta=col-b.cursorX;if(!delta)return;
+  const arrow=(terminal.modes.applicationCursorKeysMode?'\x1bO':'\x1b[')+(delta>0?'C':'D');
+  Pocket.send(arrow.repeat(Math.min(Math.abs(delta),300)));
+},{passive:true});
+// Refit once the size settles: every resize redraws the shell prompt, and dragging a pane divider would leave a trail of them.
+let settle=0;new ResizeObserver(()=>{clearTimeout(settle);settle=setTimeout(()=>{try{fit.fit()}catch(e){}},150)}).observe(host);
+setTimeout(()=>{fit.fit();Pocket.ready()},50);
+</script></body></html>

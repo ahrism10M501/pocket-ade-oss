@@ -1,0 +1,57 @@
+{
+ "summary": {
+  "agent": "codex",
+  "sessions": 2,
+  "rounds": 1,
+  "trials": 2,
+  "passed": 2,
+  "resumed": 2,
+  "disconnects": 0,
+  "loop_errors": [],
+  "run_pass": true
+ },
+ "trials": [
+  {
+   "round": 0,
+   "i": 0,
+   "session": "01a2391c-3389-7152-b484-cac41b65ff71",
+   "resumed": true,
+   "seconds": 2.3,
+   "closes": [
+    25.0
+   ],
+   "tail": [
+    "tokens used",
+    "19,566",
+    "OUTSIDE-0"
+   ],
+   "pass": true
+  },
+  {
+   "round": 0,
+   "i": 1,
+   "session": "01a2391c-33af-75c1-8399-ae84a01e0b7b",
+   "resumed": true,
+   "seconds": 2.4,
+   "closes": [
+    25.0
+   ],
+   "tail": [
+    "tokens used",
+    "19,566",
+    "OUTSIDE-1"
+   ],
+   "pass": true
+  }
+ ],
+ "args": {
+  "agent": "codex",
+  "sessions": 2,
+  "rounds": 1,
+  "sleep": 150,
+  "wake": 90,
+  "idle": 30,
+  "model": "haiku",
+  "out": "/tmp/pocket-soak"
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "summary": {
+  "agent": "claude",
+  "sessions": 1,
+  "rounds": 1,
+  "trials": 1,
+  "passed": 1,
+  "survived": 1,
+  "woke": 1,
+  "finished": 1,
+  "no_close": 1,
+  "disconnects": 0,
+  "loop_errors": [],
+  "run_pass": true
+ },
+ "trials": [
+  {
+   "round": 0,
+   "i": 0,
+   "session": "f171b5ea-4a44-4c2b-8195-c280ac661c65",
+   "started": true,
+   "turn_end": 3.7,
+   "done_at": 23.7,
+   "woke_at": 33.7,
+   "survived": true,
+   "woke": true,
+   "statuses": [
+    [
+     0.4,
+     "idle",
+     false
+    ],
+    [
+     0.4,
+     "running",
+     false
+    ],
+    [
+     3.7,
+     "idle",
+     true
+    ],
+    [
+     24.4,
+     "running",
+     false
+    ],
+    [
+     24.4,
+     "idle",
+     true
+    ],
+    [
+     33.7,
+     "disconnected",
+     false
+    ]
+   ],
+   "finished": true,
+   "closes_before_wake": [],
+   "no_close": true,
+   "pass": true
+  }
+ ],
+ "args": {
+  "agent": "claude",
+  "sessions": 1,
+  "rounds": 1,
+  "sleep": 20,
+  "wake": 60,
+  "idle": 90,
+  "model": "haiku",
+  "out": "/tmp/pocket-soak"
+ }
+}

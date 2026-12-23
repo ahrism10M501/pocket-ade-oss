@@ -1,0 +1,41 @@
+{
+ "summary": {
+  "agent": "codex",
+  "sessions": 1,
+  "rounds": 1,
+  "trials": 1,
+  "passed": 1,
+  "resumed": 1,
+  "disconnects": 0,
+  "loop_errors": [],
+  "run_pass": true
+ },
+ "trials": [
+  {
+   "round": 0,
+   "i": 0,
+   "session": "01a2390d-2c60-73f1-8201-ea84c24299b5",
+   "resumed": true,
+   "seconds": 4.0,
+   "closes": [
+    75.0
+   ],
+   "tail": [
+    "tokens used",
+    "18,628",
+    "OUTSIDE-0"
+   ],
+   "pass": true
+  }
+ ],
+ "args": {
+  "agent": "codex",
+  "sessions": 1,
+  "rounds": 1,
+  "sleep": 150,
+  "wake": 90,
+  "idle": 90,
+  "model": "haiku",
+  "out": "/tmp/pocket-soak"
+ }
+}
